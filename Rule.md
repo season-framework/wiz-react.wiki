@@ -57,6 +57,17 @@ Semantic Versioning은 다음 링크를 참고할 것(https://spoqa.github.io/20
 
 ## 할 일 분배
 
+권태욱 :
+- wiz react core
+- k8s
+
+최영태 : 
+- react build 로직 (esbuild 최적화?)
+- 아키텍쳐, 디렉토리 설계
+
+김채린 : 
+- wiz react ide
+- 소켓을 활용한 다양한 편의 기능
 
 ## Projects 작성
 
